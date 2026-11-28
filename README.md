@@ -11,7 +11,7 @@
 * **ProjectTeams** — зв'язок багато-до-багатьох (M:N) для розподілу учасників і ролей по проєктах.
 * **Equipment & EquipmentHistory** — облік техніки та історія зміни її статусів і переміщень між відділами.
 
-(<img width="601" height="314" alt="erdiagram" src="https://github.com/user-attachments/assets/9c20856f-f966-4505-9254-70348099c89b" />
+<img width="601" height="314" alt="erdiagram" src="https://github.com/user-attachments/assets/9c20856f-f966-4505-9254-70348099c89b" />
 
 ## Реалізована бізнес-логіка та звітність (`03_reporting_procedures.sql`)
 
